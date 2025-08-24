@@ -1,0 +1,68 @@
+*{
+    margin:0;
+    padding: 0;
+}
+
+body{
+    box-sizing: border-box;
+    margin-left:0.5rem;
+} 
+
+.flex{
+    display: flex;
+}
+
+#header{
+    margin-top: 1rem;
+    gap:55rem;
+}
+
+.main-div{
+    margin-top: 1rem;
+    min-height: 25rem;
+    width:80rem;
+    border: 1px solid rgb(203, 200, 200);
+}
+
+#select-lang{
+    cursor:pointer;
+}
+
+.serial-number{
+    background-color: #edebee;
+    width:2rem;
+    text-align: center;
+}
+
+textarea{
+    width:78rem;
+    min-height:25rem;
+    resize:none;
+}
+
+.show-output{
+    margin-top: 1rem;
+    width:80rem;
+    min-height:8rem;
+    background-color: black;
+    color:white;
+    p{
+        font-size: 1rem;
+        padding: 1%;
+    }
+}
+
+#compile-btn{
+    font-size: 1rem;
+    margin-top: 1rem;
+    background-color: rgb(244, 244, 91);
+    border:none;
+    padding:0.8%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#compile-btn:hover{
+    background-color: yellow;
+    padding:0.9%;
+}

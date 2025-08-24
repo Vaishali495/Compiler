@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compiler</title>
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+    <!-- script --> 
+    <script src="newScript.js" defer></script>
+</head>
+<body>
+    <header>
+        <div id="header" class="flex">
+            <h1>Type Your Code</h1>
+            <select name="language" id="select-lang">
+                <option value="C">C</option>
+                    <option value="Python">Python</option>
+                    <option value="Java Script">Java Script</option>
+                    <option value="CPP">CPP</option>
+                    <option value="Java">Java</option>
+            </select>
+        </div>
+    </header> 
+    <main>
+        <div class="main-div flex">
+            <div class="serial-number">
+                <!-- <p>1</p>
+                <p>2</p>
+                <p>3</p>
+                <p>4</p>
+                <p>5</p>
+                <p>6</p>
+                <p>7</p>
+                <p>8</p>
+                <p>9</p>
+                <p>10</p> -->
+            </div>
+            <textarea name="code" id="write-code" placeholder="#write your code"></textarea>
+        </div>
+    </main>
+    <footer>
+        <div>
+            <p>OUTPUT:</p>
+            <div class="show-output"></div>
+        </div>
+        <button id="compile-btn">Compile</button>
+    </footer>
+</body>
+</html>
